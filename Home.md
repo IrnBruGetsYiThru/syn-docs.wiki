@@ -1,0 +1,1 @@
+Welcome to some actually (mostly) up-to-date Synapse X API documentation. This should hopefully allow for a more centralized place to figure out how shit works, and to submit issues 'n shit.
